@@ -1,0 +1,16 @@
+{
+  "sounds.dsurround.heartbeat": "心跳",
+  "sounds.dsurround.tummy": "饥饿",
+  "sounds.dsurround.jump": "跳跃",
+  "sounds.dsurround.crafting": "合成",
+  "sounds.dsurround.sword.equip": "握剑",
+  "sounds.dsurround.sword.swing": "握舞剑",
+  "sounds.dsurround.blunt.equip": "手持工具",
+  "sounds.dsurround.blunt.swing": "握舞工具",
+  "sounds.dsurround.tool.equip": "握工具",
+  "sounds.dsurround.utility.equip": "装备杂物",
+  "sounds.dsurround.bow.equip": "持弓",
+  "sounds.dsurround.bow.pull": "拉弓",
+  "sounds.dsurround.bow.loose": "射箭",
+  "sounds.dsurround.swoosh": "呼嗖！"
+}

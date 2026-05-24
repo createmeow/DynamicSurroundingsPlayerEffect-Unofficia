@@ -1,0 +1,16 @@
+{
+  "sounds.dsurround.heartbeat": "Heartbeat",
+  "sounds.dsurround.tummy": "Stomach Rumble",
+  "sounds.dsurround.jump": "Jump",
+  "sounds.dsurround.crafting": "Crafting",
+  "sounds.dsurround.sword.equip": "Sword Equip",
+  "sounds.dsurround.sword.swing": "Sword Swing",
+  "sounds.dsurround.blunt.equip": "Blunt Equip",
+  "sounds.dsurround.blunt.swing": "Blunt Swing",
+  "sounds.dsurround.tool.equip": "Tool Equip",
+  "sounds.dsurround.utility.equip": "Utility Equip",
+  "sounds.dsurround.bow.equip": "Bow Equip",
+  "sounds.dsurround.bow.pull": "Bow Pull",
+  "sounds.dsurround.bow.loose": "Bow Loose",
+  "sounds.dsurround.swoosh": "Swoosh"
+}

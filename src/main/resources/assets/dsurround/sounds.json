@@ -1,0 +1,118 @@
+{
+  "heartbeat": {
+    "subtitle": "sounds.dsurround.heartbeat",
+    "sounds": [
+      "dsurround:ambient/steve/heartbeat"
+    ]
+  },
+  "tummy": {
+    "subtitle": "sounds.dsurround.tummy",
+    "sounds": [
+      "dsurround:ambient/steve/tummy1",
+      "dsurround:ambient/steve/tummy2",
+      "dsurround:ambient/steve/tummy3"
+    ]
+  },
+  "jump": {
+    "subtitle": "sounds.dsurround.jump",
+    "sounds": [
+      "dsurround:ambient/steve/jump"
+    ]
+  },
+  "crafting": {
+    "subtitle": "sounds.dsurround.crafting",
+    "sounds": [
+      "dsurround:ambient/steve/crafthammer1",
+      "dsurround:ambient/steve/crafthammer2",
+      "dsurround:ambient/steve/craftsand1",
+      "dsurround:ambient/steve/craftsand2",
+      "dsurround:ambient/steve/craftsaw1",
+      "dsurround:ambient/steve/craftsaw2"
+    ]
+  },
+  "sword.equip": {
+    "subtitle": "sounds.dsurround.sword.equip",
+    "sounds": [
+      "dsurround:ambient/items/sword_draw"
+    ]
+  },
+  "sword.swing": {
+    "subtitle": "sounds.dsurround.sword.swing",
+    "sounds": [
+      "dsurround:ambient/items/sword_swing1",
+      "dsurround:ambient/items/sword_swing2",
+      "dsurround:ambient/items/sword_swing3",
+      "dsurround:ambient/items/sword_swing4",
+      "dsurround:ambient/items/sword_swing5",
+      "dsurround:ambient/items/sword_swing6",
+      "dsurround:ambient/items/sword_swing7",
+      "dsurround:ambient/items/sword_swing8",
+      "dsurround:ambient/items/sword_swing9"
+    ]
+  },
+  "blunt.equip": {
+    "subtitle": "sounds.dsurround.blunt.equip",
+    "sounds": [
+      "dsurround:ambient/items/blunt_draw"
+    ]
+  },
+  "blunt.swing": {
+    "subtitle": "sounds.dsurround.blunt.swing",
+    "sounds": [
+      "dsurround:ambient/items/blunt_swing1",
+      "dsurround:ambient/items/blunt_swing2",
+      "dsurround:ambient/items/blunt_swing3",
+      "dsurround:ambient/items/blunt_swing4",
+      "dsurround:ambient/items/blunt_swing5"
+    ]
+  },
+  "tool.equip": {
+    "subtitle": "sounds.dsurround.tool.equip",
+    "sounds": [
+      "dsurround:ambient/items/tool_draw"
+    ]
+  },
+  "utility.equip": {
+    "subtitle": "sounds.dsurround.utility.equip",
+    "sounds": [
+      "dsurround:ambient/items/utility_draw"
+    ]
+  },
+  "bow.equip": {
+    "subtitle": "sounds.dsurround.bow.equip",
+    "sounds": [
+      "dsurround:ambient/items/bow_draw"
+    ]
+  },
+  "bow.pull": {
+    "subtitle": "sounds.dsurround.bow.pull",
+    "sounds": [
+      "dsurround:ambient/items/bow_pull1",
+      "dsurround:ambient/items/bow_pull2",
+      "dsurround:ambient/items/bow_pull3",
+      "dsurround:ambient/items/bow_pull4",
+      "dsurround:ambient/items/bow_pull5"
+    ]
+  },
+  "bow.loose": {
+    "subtitle": "sounds.dsurround.bow.loose",
+    "sounds": [
+      "dsurround:ambient/items/bow_loose1",
+      "dsurround:ambient/items/bow_loose2",
+      "dsurround:ambient/items/bow_loose3",
+      "dsurround:ambient/items/bow_loose4"
+    ]
+  },
+  "swoosh": {
+    "subtitle": "sounds.dsurround.swoosh",
+    "sounds": [
+      "dsurround:ambient/items/swoosh1",
+      "dsurround:ambient/items/swoosh2",
+      "dsurround:ambient/items/swoosh3",
+      "dsurround:ambient/items/swoosh4",
+      "dsurround:ambient/items/swoosh5",
+      "dsurround:ambient/items/swoosh6",
+      "dsurround:ambient/items/swoosh7"
+    ]
+  }
+}
