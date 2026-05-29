@@ -12,5 +12,11 @@
   "sounds.dsurround.bow.equip": "Bow Equip",
   "sounds.dsurround.bow.pull": "Bow Pull",
   "sounds.dsurround.bow.loose": "Bow Loose",
-  "sounds.dsurround.swoosh": "Swoosh"
+  "sounds.dsurround.swoosh": "Swoosh",
+  "sounds.dsurround.armor.leather": "Leather Armor Clank",
+  "sounds.dsurround.armor.chain": "Chain Armor Clank",
+  "sounds.dsurround.armor.iron": "Iron Armor Clank",
+  "sounds.dsurround.armor.gold": "Gold Armor Clank",
+  "sounds.dsurround.armor.diamond": "Diamond Armor Clank",
+  "sounds.dsurround.armor.netherite": "Netherite Armor Clank"
 }

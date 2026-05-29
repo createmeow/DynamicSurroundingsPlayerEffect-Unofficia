@@ -75,6 +75,19 @@ public class Config {
             .comment("制作音效音量 (0.0 - 1.0)")
             .defineInRange("crafting.volume", 1.0, 0.0, 1.0);
 
+    // ========== 盔甲音效配置 ==========
+    public static final ModConfigSpec.BooleanValue ENABLE_ARMOR_SOUNDS = BUILDER
+            .comment("是否启用盔甲行走音效")
+            .define("armorSounds.enable", true);
+
+    public static final ModConfigSpec.DoubleValue ARMOR_VOLUME = BUILDER
+            .comment("盔甲音效音量 (0.0 - 1.0)")
+            .defineInRange("armorSounds.volume", 0.8, 0.0, 1.0);
+
+    public static final ModConfigSpec.IntValue ARMOR_INTERVAL = BUILDER
+            .comment("盔甲音效播放间隔 (ticks, 10-40)")
+            .defineInRange("armorSounds.interval", 18, 10, 40);
+
     // ========== 药水粒子配置 ==========
     public static final ModConfigSpec.BooleanValue HIDE_POTION_PARTICLES = BUILDER
             .comment("是否隐藏玩家药水粒子效果")
