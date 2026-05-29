@@ -12,5 +12,11 @@
   "sounds.dsurround.bow.equip": "持弓",
   "sounds.dsurround.bow.pull": "拉弓",
   "sounds.dsurround.bow.loose": "射箭",
-  "sounds.dsurround.swoosh": "呼嗖！"
+  "sounds.dsurround.swoosh": "呼嗖！",
+  "sounds.dsurround.armor.leather": "皮革盔甲",
+  "sounds.dsurround.armor.chain": "锁链盔甲",
+  "sounds.dsurround.armor.iron": "铁盔甲",
+  "sounds.dsurround.armor.gold": "金盔甲",
+  "sounds.dsurround.armor.diamond": "钻石盔甲",
+  "sounds.dsurround.armor.netherite": "下界合金盔甲"
 }
