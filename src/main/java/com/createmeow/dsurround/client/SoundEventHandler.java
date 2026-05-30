@@ -57,7 +57,8 @@ public class SoundEventHandler {
      */
     @SubscribeEvent
     public static void onPlayerTick(PlayerTickEvent.Post event) {
-        if (MINECRAFT.level == null) return;
+        // 确保只在客户端渲染线程上执行音效逻辑（防止与C2ME等多线程模组冲突）
+        if (!MINECRAFT.isSameThread()) return;
 
         LocalPlayer player = MINECRAFT.player;
         if (player == null) return;
