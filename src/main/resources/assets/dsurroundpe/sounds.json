@@ -1,0 +1,146 @@
+{
+  "sword.equip": {
+    "subtitle": "sounds.dsurroundpe.sword.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/sword_draw"
+    ]
+  },
+  "tool.equip": {
+    "subtitle": "sounds.dsurroundpe.tool.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/tool_draw"
+    ]
+  },
+  "blunt.equip": {
+    "subtitle": "sounds.dsurroundpe.blunt.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/blunt_draw"
+    ]
+  },
+  "bow.equip": {
+    "subtitle": "sounds.dsurroundpe.bow.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/bow_draw"
+    ]
+  },
+  "utility.equip": {
+    "subtitle": "sounds.dsurroundpe.utility.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/utility_draw"
+    ]
+  },
+  "potion.equip": {
+    "subtitle": "sounds.dsurroundpe.potion.equip",
+    "sounds": [
+      "dsurroundpe:ambient/items/potion_slosh1",
+      "dsurroundpe:ambient/items/potion_slosh2",
+      "dsurroundpe:ambient/items/potion_slosh3",
+      "dsurroundpe:ambient/items/potion_slosh4"
+    ]
+  },
+  "sword.swing": {
+    "subtitle": "sounds.dsurroundpe.sword.swing",
+    "sounds": [
+      "dsurroundpe:ambient/items/sword_swing1",
+      "dsurroundpe:ambient/items/sword_swing2",
+      "dsurroundpe:ambient/items/sword_swing3",
+      "dsurroundpe:ambient/items/sword_swing4",
+      "dsurroundpe:ambient/items/sword_swing5",
+      "dsurroundpe:ambient/items/sword_swing6",
+      "dsurroundpe:ambient/items/sword_swing7",
+      "dsurroundpe:ambient/items/sword_swing8",
+      "dsurroundpe:ambient/items/sword_swing9"
+    ]
+  },
+  "tool.swing": {
+    "subtitle": "sounds.dsurroundpe.tool.swing",
+    "sounds": [
+      "dsurroundpe:ambient/items/swoosh1",
+      "dsurroundpe:ambient/items/swoosh2",
+      "dsurroundpe:ambient/items/swoosh3",
+      "dsurroundpe:ambient/items/swoosh4"
+    ]
+  },
+  "blunt.swing": {
+    "subtitle": "sounds.dsurroundpe.blunt.swing",
+    "sounds": [
+      "dsurroundpe:ambient/items/blunt_swing1",
+      "dsurroundpe:ambient/items/blunt_swing2",
+      "dsurroundpe:ambient/items/blunt_swing3",
+      "dsurroundpe:ambient/items/blunt_swing4",
+      "dsurroundpe:ambient/items/blunt_swing5"
+    ]
+  },
+  "swoosh": {
+    "subtitle": "sounds.dsurroundpe.swoosh",
+    "sounds": [
+      "dsurroundpe:ambient/items/swoosh1",
+      "dsurroundpe:ambient/items/swoosh2",
+      "dsurroundpe:ambient/items/swoosh3",
+      "dsurroundpe:ambient/items/swoosh4",
+      "dsurroundpe:ambient/items/swoosh5",
+      "dsurroundpe:ambient/items/swoosh6",
+      "dsurroundpe:ambient/items/swoosh7"
+    ]
+  },
+  "bow.pull": {
+    "subtitle": "sounds.dsurroundpe.bow.pull",
+    "sounds": [
+      "dsurroundpe:ambient/items/bow_pull1",
+      "dsurroundpe:ambient/items/bow_pull2",
+      "dsurroundpe:ambient/items/bow_pull3",
+      "dsurroundpe:ambient/items/bow_pull4",
+      "dsurroundpe:ambient/items/bow_pull5"
+    ]
+  },
+  "bow.loose": {
+    "subtitle": "sounds.dsurroundpe.bow.loose",
+    "sounds": [
+      "dsurroundpe:ambient/items/bow_loose1",
+      "dsurroundpe:ambient/items/bow_loose2",
+      "dsurroundpe:ambient/items/bow_loose3",
+      "dsurroundpe:ambient/items/bow_loose4"
+    ]
+  },
+  "player.heartbeat": {
+    "subtitle": "sounds.dsurroundpe.player.heartbeat",
+    "sounds": [
+      "dsurroundpe:ambient/steve/heartbeat"
+    ]
+  },
+  "player.tummy": {
+    "subtitle": "sounds.dsurroundpe.player.tummy",
+    "sounds": [
+      "dsurroundpe:ambient/steve/tummy1",
+      "dsurroundpe:ambient/steve/tummy2",
+      "dsurroundpe:ambient/steve/tummy3"
+    ]
+  },
+  "player.jump": {
+    "subtitle": "sounds.dsurroundpe.player.jump",
+    "sounds": [
+      "dsurroundpe:ambient/steve/jump"
+    ]
+  },
+  "player.crafthammer": {
+    "subtitle": "sounds.dsurroundpe.player.crafting",
+    "sounds": [
+      "dsurroundpe:ambient/steve/crafthammer1",
+      "dsurroundpe:ambient/steve/crafthammer2"
+    ]
+  },
+  "player.craftsand": {
+    "subtitle": "sounds.dsurroundpe.player.crafting",
+    "sounds": [
+      "dsurroundpe:ambient/steve/craftsand1",
+      "dsurroundpe:ambient/steve/craftsand2"
+    ]
+  },
+  "player.craftsaw": {
+    "subtitle": "sounds.dsurroundpe.player.crafting",
+    "sounds": [
+      "dsurroundpe:ambient/steve/craftsaw1",
+      "dsurroundpe:ambient/steve/craftsaw2"
+    ]
+  }
+}

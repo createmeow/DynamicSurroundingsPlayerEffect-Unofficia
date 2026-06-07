@@ -6,7 +6,7 @@
 
 **原mod仓库： <https://github.com/OreCruncher/DynamicSurroundings>**
 
-由 *createmeow* 移植部分玩家效果到 1.21.1 版本，且根据新增的武器对其设置了音效
+由 *createmeow* 移植部分玩家效果到 1.21.1 版本，且根据新增的武器以及作者对本模组的见解对部分物品重新设置了音效
 
 当前版本基于Dynamic Surroundings的 1.12.2-3.5.3.1BETA 版本进行移植，遵循并使用 MIT License
 
@@ -19,6 +19,7 @@
 - 弓箭音效（拉弓/松开弓弦）
 - 合成音效
 - 挥砍音效（剑/斧/镐/铲/锄/重锤/三叉戟）
+- 可配置单独关闭某项功能
 
 ## License
 

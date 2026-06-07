@@ -1,0 +1,18 @@
+{
+  "sounds.dsurroundpe.sword.equip": "剑装备",
+  "sounds.dsurroundpe.tool.equip": "工具装备",
+  "sounds.dsurroundpe.blunt.equip": "斧装备",
+  "sounds.dsurroundpe.bow.equip": "弓装备",
+  "sounds.dsurroundpe.utility.equip": "物品装备",
+  "sounds.dsurroundpe.potion.equip": "药水晃动",
+  "sounds.dsurroundpe.sword.swing": "剑挥动",
+  "sounds.dsurroundpe.tool.swing": "工具挥动",
+  "sounds.dsurroundpe.blunt.swing": "斧挥动",
+  "sounds.dsurroundpe.swoosh": "嗖嗖",
+  "sounds.dsurroundpe.bow.pull": "拉弦",
+  "sounds.dsurroundpe.bow.loose": "放箭",
+  "sounds.dsurroundpe.player.heartbeat": "心跳声",
+  "sounds.dsurroundpe.player.tummy": "肚子咕噜叫",
+  "sounds.dsurroundpe.player.jump": "跳跃",
+  "sounds.dsurroundpe.player.crafting": "合成物品"
+}
