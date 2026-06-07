@@ -6,74 +6,63 @@ import net.minecraft.sounds.SoundEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-/**
- * 注册所有自定义音效事件
- */
 public class ModSounds {
-    public static final DeferredRegister<SoundEvent> SOUND_EVENTS =
-            DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, dsurround.MODID);
 
-    // 心跳声
-    public static final DeferredHolder<SoundEvent, SoundEvent> HEARTBEAT =
-            registerSound("heartbeat");
+    public static final DeferredRegister<SoundEvent> SOUNDS =
+            DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, Constants.MOD_ID);
 
-    // 饿肚子声
-    public static final DeferredHolder<SoundEvent, SoundEvent> TUMMY =
-            registerSound("tummy");
-
-    // 跳跃音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> JUMP =
-            registerSound("jump");
-
-    // 制作音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> CRAFTING =
-            registerSound("crafting");
-
-    // 剑装备音效
+    // 武器/工具切换音效
     public static final DeferredHolder<SoundEvent, SoundEvent> SWORD_EQUIP =
             registerSound("sword.equip");
-
-    // 剑挥舞音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> SWORD_SWING =
-            registerSound("sword.swing");
-
-    // 钝器装备音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> BLUNT_EQUIP =
-            registerSound("blunt.equip");
-
-    // 钝器挥舞音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> BLUNT_SWING =
-            registerSound("blunt.swing");
-
-    // 工具装备音效
     public static final DeferredHolder<SoundEvent, SoundEvent> TOOL_EQUIP =
             registerSound("tool.equip");
-
-    // 杂项装备音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> UTILITY_EQUIP =
-            registerSound("utility.equip");
-
-    // 弓装备音效
+    public static final DeferredHolder<SoundEvent, SoundEvent> BLUNT_EQUIP =
+            registerSound("blunt.equip");
     public static final DeferredHolder<SoundEvent, SoundEvent> BOW_EQUIP =
             registerSound("bow.equip");
+    public static final DeferredHolder<SoundEvent, SoundEvent> UTILITY_EQUIP =
+            registerSound("utility.equip");
+    public static final DeferredHolder<SoundEvent, SoundEvent> POTION_EQUIP =
+            registerSound("potion.equip");
 
-    // 弓拉弦音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> BOW_PULL =
-            registerSound("bow.pull");
-
-    // 弓松开音效
-    public static final DeferredHolder<SoundEvent, SoundEvent> BOW_LOOSE =
-            registerSound("bow.loose");
-
-    // 嗖嗖音效
+    // 挥动音效
+    public static final DeferredHolder<SoundEvent, SoundEvent> SWORD_SWING =
+            registerSound("sword.swing");
+    public static final DeferredHolder<SoundEvent, SoundEvent> TOOL_SWING =
+            registerSound("tool.swing");
+    public static final DeferredHolder<SoundEvent, SoundEvent> BLUNT_SWING =
+            registerSound("blunt.swing");
     public static final DeferredHolder<SoundEvent, SoundEvent> SWOOSH =
             registerSound("swoosh");
 
-    /**
-     * 注册一个音效事件
-     */
+    // 弓箭音效
+    public static final DeferredHolder<SoundEvent, SoundEvent> BOW_PULL =
+            registerSound("bow.pull");
+    public static final DeferredHolder<SoundEvent, SoundEvent> BOW_LOOSE =
+            registerSound("bow.loose");
+
+    // 玩家状态音效
+    public static final DeferredHolder<SoundEvent, SoundEvent> HEARTBEAT =
+            registerSound("player.heartbeat");
+    public static final DeferredHolder<SoundEvent, SoundEvent> TUMMY =
+            registerSound("player.tummy");
+    public static final DeferredHolder<SoundEvent, SoundEvent> JUMP =
+            registerSound("player.jump");
+
+    // 合成音效
+    public static final DeferredHolder<SoundEvent, SoundEvent> CRAFT_HAMMER =
+            registerSound("player.crafthammer");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CRAFT_SAND =
+            registerSound("player.craftsand");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CRAFT_SAW =
+            registerSound("player.craftsaw");
+
+    // 盔甲音效（仅用于走路效果，使用原版音效事件）
+    // 不需要注册自定义音效，直接引用原版 SoundEvents
+
     private static DeferredHolder<SoundEvent, SoundEvent> registerSound(String name) {
-        return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(
-                ResourceLocation.fromNamespaceAndPath(dsurround.MODID, name)));
+        return SOUNDS.register(name,
+                () -> SoundEvent.createVariableRangeEvent(
+                        ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, name)));
     }
 }

@@ -1,0 +1,18 @@
+{
+  "sounds.dsurroundpe.sword.equip": "Sword equipped",
+  "sounds.dsurroundpe.tool.equip": "Tool equipped",
+  "sounds.dsurroundpe.blunt.equip": "Axe equipped",
+  "sounds.dsurroundpe.bow.equip": "Bow equipped",
+  "sounds.dsurroundpe.utility.equip": "Item equipped",
+  "sounds.dsurroundpe.potion.equip": "Potion slosh",
+  "sounds.dsurroundpe.sword.swing": "Sword swings",
+  "sounds.dsurroundpe.tool.swing": "Tool swings",
+  "sounds.dsurroundpe.blunt.swing": "Axe swings",
+  "sounds.dsurroundpe.swoosh": "Whoosh",
+  "sounds.dsurroundpe.bow.pull": "Bow drawn",
+  "sounds.dsurroundpe.bow.loose": "Bow released",
+  "sounds.dsurroundpe.player.heartbeat": "Heart beating",
+  "sounds.dsurroundpe.player.tummy": "Stomach rumbling",
+  "sounds.dsurroundpe.player.jump": "Player jumps",
+  "sounds.dsurroundpe.player.crafting": "Crafting item"
+}
