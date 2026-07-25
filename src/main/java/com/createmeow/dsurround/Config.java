@@ -198,6 +198,9 @@ public class Config {
             builder.pop(); // Types
             builder.pop(); // WeaponSwingSounds
 
+            // ========== 弓箭音效 ==========
+            builder.push("BowSounds");
+
             ENABLE_BOW_SOUNDS = builder
                     .comment("Enable bow pull and loose sounds")
                     .define("enableBowSounds", true);
@@ -206,7 +209,7 @@ public class Config {
                     .comment("Bow sound volume (0.0-1.0)")
                     .defineInRange("bowVolume", 0.5, 0.0, 1.0);
 
-            builder.pop();
+            builder.pop(); // BowSounds
 
             // ========== 盔甲走路音效 ==========
             builder.push("ArmorSounds");
